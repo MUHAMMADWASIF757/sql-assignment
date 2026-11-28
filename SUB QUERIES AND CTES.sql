@@ -1,8 +1,4 @@
-
-USE BikeStores;
-GO
-
--- Q1
+-- Q1 --
 
 SELECT TOP 10
     first_name AS First_Name,
